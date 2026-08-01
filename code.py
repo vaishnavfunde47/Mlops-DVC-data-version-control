@@ -13,7 +13,7 @@ df = pd.DataFrame(data)
 
 # Add a new row
 new_row = {
-    "Name": "Vaishnav",
+    "Name": "snaket",
     "Age": 22,
     "City": "Ahilyanagar"
 }
