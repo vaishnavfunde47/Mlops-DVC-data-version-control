@@ -13,9 +13,15 @@ df = pd.DataFrame(data)
 
 # Add a new row
 new_row = {
-    "Name": "snaket",
+    "Name": "Gf",
     "Age": 22,
     "City": "Ahilyanagar"
+}
+# Add a new row
+new_row = {
+    "Name": "Gf2",
+    "Age": 26,
+    "City": "city2"
 }
 
 df.loc[len(df.index)] = new_row
